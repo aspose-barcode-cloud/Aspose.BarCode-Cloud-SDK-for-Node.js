@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python
 """Publish the coverage result of one SDK to the test-coverage repository.
 
 The repository https://github.com/aspose-barcode-cloud/test-coverage holds the
