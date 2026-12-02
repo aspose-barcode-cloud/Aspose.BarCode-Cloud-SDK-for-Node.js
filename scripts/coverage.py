@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python
 """Line coverage gate and badge generator shared by all Aspose.BarCode Cloud SDKs.
 
 This file lives in the codegen repository (scripts/coverage.py) and is copied
